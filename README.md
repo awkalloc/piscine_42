@@ -20,3 +20,13 @@ Total Logtime: 301h (26 days)
 * **Exam01**: 100 / 100 ✅
 * **Exam02**: 100 / 100 ✅
 * **Exam Final**: 72 / 100 ✅
+
+During this experience, thanks to the peer learning I discovered how to program on C:
+- String manipulation
+- Recursive programming
+- Arguments
+- Pointers and Memory allocation
+- Header files and Makefile
+- Structures and linked lists
+- Team work and complex structured projects
+- The basics of bash
